@@ -1,0 +1,16 @@
+.vagrant/
+*.log
+*.tmp
+*.bak
+
+# VirtualBox
+*.vdi
+*.vmdk
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+Thumbs.db
+.DS_Store
