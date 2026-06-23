@@ -33,8 +33,19 @@ htop
 
 ## Network
 ```bash
+nslookup
+dig
 ss -tulnp
+ip link
 ip addr
+ip addr <IP>/subnet dev eth0
+/etc/hosts
+/etc/resolv.config
+route
+ip route add ip/subnet via gatewayIP
+/etc/network/interfaces
+telnet
+netstat -an |grep 80 /grep -i LISTEN
 ```
 ---
 
@@ -63,11 +74,16 @@ echo | openssl s_client -showcerts -servername app01.com -connect app01:443 2>/d
 
 ## Storage and Partition
 
+```bash
+lsblk
+```
+---
+
 ### how to crate the partition
 
 1. To see the block device into the system:
 ```bash
-ls -blk
+lsblk
 ```
 2. To create partition ex. creating sda disk partiotion:
 ```bash 
@@ -107,4 +123,3 @@ df -hp | grep /dev/sda1
 echo "/dev/sda1 /mnt/data ext4 rw 0 0" >> /etc/fstab
 ```
 ---
-
