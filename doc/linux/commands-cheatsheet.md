@@ -8,6 +8,10 @@ ls -ltr
 pwd
 find
 ```
+### To changes the word /value in the file ex, change http word to https in script name /home/myscripts
+```bash
+sed -i 's/http/https/g' /home/myscripts
+```
 ---
 
 ## Disk
@@ -52,6 +56,7 @@ netstat -an |grep 80 /grep -i LISTEN
 ## Services
 ```bash
 systemctl status nginx
+sudo systemctl is-active http
 ```
 ---
 
@@ -121,5 +126,29 @@ df -hp | grep /dev/sda1
 
 ```bash
 echo "/dev/sda1 /mnt/data ext4 rw 0 0" >> /etc/fstab
+```
+---
+
+## USER and GROUP
+
+```bash
+who
+whoami
+useradd
+groupadd
+passwd
+```
+---
+
+## Command Line Interface (CLI) 
+
+To check the command type builtin or binary
+```bash
+type
+```
+To check all keyword and builtin 
+```bash
+compgen -b
+compgen -k
 ```
 ---
