@@ -179,6 +179,75 @@ git merge --abort
 
 ---
 
+
+# Remote Repository
+
+Add Remote Repository
+
+```bash
+git remote add origin <repository-url>
+```
+
+View Remote Repository
+
+```bash
+git remote -v
+```
+
+Clone Repository
+
+```bash
+git clone <repository-url>
+```
+
+Push Changes
+
+```bash
+git push origin main
+```
+
+Push Feature Branch
+
+```bash
+git push origin feature/login
+```
+
+Fetch Changes
+
+```bash
+git fetch origin main
+```
+
+Pull Changes
+
+```bash
+git pull origin main
+```
+
+View All Branches
+
+```bash
+git branch -a
+```
+
+---
+
+# Merge Conflict
+
+Stage Resolved File
+
+```bash
+git add filename
+```
+
+Commit Resolution
+
+```bash
+git commit -m "Resolve merge conflict"
+```
+
+---
+
 # Git Workflow
 
 ```text
@@ -234,34 +303,69 @@ git merge feature/login
 | git merge branch-name | Merge branch |
 | git merge --no-ff branch-name | Merge with merge commit |
 | git merge --abort | Cancel merge |
+| git remote add origin URL | Add remote repository |
+| git remote -v | View remote URLs |
+| git push origin main | Push changes |
+| git clone URL | Clone repository |
+| git fetch origin main | Download remote changes |
+| git pull origin main | Fetch and merge |
+| git branch -a | Show all local and remote branches |
+| git add filename | Stage resolved conflict |
+| git commit -m | Commit conflict resolution |
 
 ---
 
-# Fast Revision
 
-```bash
-git init
+# Collaboration Workflow
 
-git status
-
-git add .
-
-git commit -m "message"
-
-git log --oneline
-
-git checkout -b feature/login
-
-git branch
-
-git checkout main
-
-git merge feature/login
-
-git branch -d feature/login
+```text
+Create Feature Branch
+        │
+Develop Feature
+        │
+git add
+        │
+git commit
+        │
+git push origin feature-name
+        │
+Create Pull Request
+        │
+Code Review
+        │
+Approval
+        │
+Merge to Main
 ```
 
 ---
+
+# Fork Workflow
+
+```text
+Original Repository
+        │
+Fork
+        │
+Clone Fork
+        │
+Create Branch
+        │
+Modify Code
+        │
+Commit
+        │
+Push
+        │
+Pull Request
+        │
+Repository Owner Reviews
+        │
+Merge
+```
+
+---
+
 
 # Enterprise Best Practices
 
